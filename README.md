@@ -27,6 +27,21 @@ back the way it was.
 Illustrator 2021 (25.0) or later, macOS or Windows. Tested on Illustrator 2026 on macOS.
 **Not yet tested on Windows or on Illustrator 2021 itself:** reports are welcome.
 
+## Install
+
+Download the installer from [Releases](https://github.com/ibrahim833/outline-all-text/releases/latest).
+Quit Illustrator first.
+
+- **macOS:** unzip `OutlineAllText-macOS.zip` and open the `.pkg`. If macOS blocks it, click Done, then
+  System Settings > Privacy & Security > **Open Anyway**.
+- **Windows:** unzip all of `OutlineAllText-Windows.zip`, then double-click `Install.cmd`. If Windows
+  warns you, click More info > Run anyway.
+
+Start Illustrator and open **Window > Extensions > Outline All Text**.
+
+The extension is signed with the author's own certificate. The installers aren't registered with
+Apple or Microsoft, which is why the system warns you.
+
 ## Install from source
 
 **macOS**

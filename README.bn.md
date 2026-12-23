@@ -8,13 +8,19 @@ Illustrator-এর ফ্রি প্যানেল। এক ক্লিক�
 **দরকার:** Illustrator 2021 (25.0) বা তার পরের ভার্সন। Mac-এ Illustrator 2026-এ পরীক্ষা করা।
 Windows-এ এখনো পরীক্ষা করা হয়নি।
 
-## ইনস্টল (Mac)
+## ইনস্টল
 
-1. এই ফোল্ডারে Terminal খুলে চালান: `sh tools/install-dev.sh`
-2. Illustrator বন্ধ করে আবার চালু করুন।
-3. **Window > Extensions > Outline All Text** খুলুন।
+[Releases](https://github.com/ibrahim833/outline-all-text/releases/latest) থেকে ইনস্টলার নামান, তারপর
+Illustrator বন্ধ করুন।
 
-Windows-এর নিয়ম [README.md](README.md)-তে আছে।
+- **Mac:** `OutlineAllText-macOS.zip` খুলে `.pkg` ফাইলে ডাবল-ক্লিক করুন। Mac আটকালে Done চাপুন, তারপর
+  System Settings > Privacy & Security > **Open Anyway**।
+- **Windows:** `OutlineAllText-Windows.zip` পুরোটা আনজিপ করে `Install.cmd`-এ ডাবল-ক্লিক করুন। সতর্কতা
+  দেখালে More info > Run anyway।
+
+এরপর Illustrator চালু করে **Window > Extensions > Outline All Text** খুলুন।
+
+সোর্স কোড থেকে ইনস্টলের নিয়ম [README.md](README.md)-তে আছে।
 
 ## ব্যবহার
 
