@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outline All Text</title>
+<link rel="stylesheet" href="css/panel.css">
+</head>
+<body>
+<header class="head">
+  <h1>Outline All Text</h1>
+  <span id="ver" class="ver"></span>
+</header>
+
+<main class="main">
+  <!-- 1 · WHAT IS IN THE FILE -->
+  <section class="sec">
+    <h2>In this file</h2>
+    <div id="scanOut"><p class="empty-doc">Open a document in Illustrator.</p></div>
+    <div class="scan-row"><button type="button" class="btn small" id="rescan" title="Count the text again">Rescan</button></div>
+  </section>
+
+  <!-- 2 · WHAT TO OUTLINE -->
+  <section class="sec">
+    <h2>Outline</h2>
+    <div class="field">
+      <div class="seg" id="scope" role="radiogroup" aria-label="What to outline">
+        <button type="button" data-v="doc">Whole document</button>
+        <button type="button" data-v="sel">Selection</button>
+        <button type="button" data-v="all">All open files</button>
+      </div>
+    </div>
+    <label class="check"><input id="locked" type="checkbox" checked> <span>Text on locked layers and locked objects <span class="sub">(locked again after)</span></span></label>
+    <label class="check"><input id="hidden" type="checkbox" checked> <span>Hidden text and hidden layers <span class="sub">(hidden again after)</span></span></label>
+    <label class="check"><input id="symbols" type="checkbox" checked> <span>Text inside symbols <span class="sub">(breaks those symbols apart)</span></span></label>
+    <label class="check"><input id="envelopes" type="checkbox" checked> <span>Text inside envelopes <span class="sub">(expands those envelopes)</span></span></label>
+    <label class="check"><input id="empty" type="checkbox" checked> <span>Delete empty text frames</span></label>
+    <label class="check"><input id="stopMissing" type="checkbox" checked> <span>Stop if a font is missing</span></label>
+  </section>
+
+  <!-- 3 · SAVING -->
+  <section class="sec">
+    <h2>Save</h2>
+    <div class="field">
+      <div class="seg" id="mode" role="radiogroup" aria-label="Where the outlines go">
+        <button type="button" data-v="copy" title="Your file stays as it is, with live text">Outlined copy</button>
+        <button type="button" data-v="inplace" title="Outlines the open document itself">Change this file</button>
+      </div>
+    </div>
+    <div id="copyOpts">
+      <p class="hint">Your file keeps its live text and stays open. The copy is saved beside it.</p>
+      <div class="row2">
+        <label class="field grow"><span class="lbl">File name ends with</span><input type="text" id="suffix" spellcheck="false"></label>
+      </div>
+      <p class="hint" id="namePreview"></p>
+      <div class="field"><span class="lbl">Save to folder</span>
+        <div class="pick">
+          <span class="path" id="folderPath"></span>
+          <button type="button" class="btn small" id="folderBtn">Choose…</button>
+          <button type="button" class="btn ghost small x" id="folderClear" title="Same folder as the file" aria-label="Same folder as the file">×</button>
+        </div>
+      </div>
+      <label class="check"><input id="pdf" type="checkbox"> <span>Also save a print PDF <span class="sub">(High Quality Print)</span></span></label>
+      <label class="check"><input id="openCopy" type="checkbox"> <span>Open the outlined copy too</span></label>
+    </div>
+    <p class="hint" id="inplaceHint" hidden>The open document itself changes. File › Revert brings back the last saved version.</p>
+  </section>
+
+  <section class="sec" id="reportSec" hidden>
+    <h2>Last run</h2>
+    <ul class="warnings" id="warnings"></ul>
+    <pre class="report" id="report"></pre>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="status" id="status" role="status"></span>
+  <div class="foot-row">
+    <span class="credit">Developed by Ibrahim Hossain</span>
+    <button class="go" id="go" type="button">Outline all text</button>
+  </div>
+</footer>
+
+<div id="ask" class="ask" role="alertdialog" aria-modal="true" aria-labelledby="askTitle" aria-describedby="askText" hidden>
+  <div class="ask-card">
+    <h2 id="askTitle"></h2>
+    <p id="askText"></p>
+    <div class="ask-row" id="askButtons"></div>
+  </div>
+</div>
+
+<script src="js/panel.js"></script>
+</body>
+</html>
