@@ -1,0 +1,12 @@
+{
+  "name": "outline-all-text",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Adobe Illustrator panel that outlines every text in a document in one click, locked and hidden text included, and keeps the original as it is",
+  "author": "Ibrahim Hossain (https://creativeibrahim.com)",
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "install-dev": "sh tools/install-dev.sh",
+    "package": "node tools/package.mjs"
+  }
+}
